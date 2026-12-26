@@ -38,8 +38,8 @@ Change `$DelaySeconds` to `1800` (30 minutes) or `3600` (1 hour) for long-term m
 
 ```powershell
 # Examples: 60 = 1 min | 600 = 10 mins | 1800 = 30 mins | 3600 = 1 hour
-\$DelaySeconds = 60
-LogFile = "PSScriptRoot\internet_speeds.csv"
+$DelaySeconds = 60
+$LogFile = "$PSScriptRoot\internet_speeds.csv"
 ```
 
 
