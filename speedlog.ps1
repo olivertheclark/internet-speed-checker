@@ -1,6 +1,6 @@
 # Change this number to adjust the delay in seconds (60 = 1 min, 1800 = 30 mins)
 $DelaySeconds = 60
-$LogFile = "$PSScriptRoot\starlink_speeds.csv"
+$LogFile = "$PSScriptRoot\internet_speeds.csv"
 
 # Create the file and add column headers only if it doesn't exist yet
 if (-not (Test-Path $LogFile)) {
