@@ -15,7 +15,7 @@ while ($true) {
     Write-Host "[$Time] Running test..." -NoNewline
 
     try {
-        $Result = speedtest --format=json | ConvertFrom-Json
+        $Result = speedtest --accept-license --accept-gdpr --format=json | ConvertFrom-Json
         $Ping = [math]::Round($Result.ping.latency, 2)
         $Jitter = [math]::Round($Result.ping.jitter, 2)
         $Down = [math]::Round(($Result.download.bandwidth * 8) / 1000000, 2)
